@@ -1,1 +1,1 @@
-puts 'What'
+puts 'Why'
